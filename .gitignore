@@ -1,0 +1,36 @@
+# Entorno Virtual de Python
+/venv/
+/env/
+*.env
+
+# Archivos de configuración y secretos
+.env
+local_settings.py
+
+# Archivos compilados y caches de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django
+*.log
+/db.sqlite3
+/media/
+
+# Artefactos del proyecto
+/chroma_db/
+celerybeat-schedule
+
+# Archivos de IDEs y editores de código
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+.docx
+.pdf
